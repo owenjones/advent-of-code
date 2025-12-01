@@ -1,4 +1,4 @@
-module day01
+module day00
     use aoc_lib, only: load_input
     implicit none
 
@@ -17,4 +17,4 @@ contains
         ! write(*, '(a, i0)') "Part 2: ", answer
 
     end subroutine main
-end module day01
+end module day00
