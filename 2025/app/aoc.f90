@@ -1,5 +1,5 @@
 program aoc
-  use day01, only: main
+  use day03, only: main
   implicit none
 
   call main
