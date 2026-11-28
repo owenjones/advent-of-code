@@ -1,11 +1,10 @@
 # Advent of Code
 *[Advent of Code](https://adventofcode.com/) is an Advent calendar of small programming puzzles for a variety of skill sets and skill levels that can be solved in any programming language you like.*
 
-Here are my solutions :)
-
 | Year                                  | Language | Stars  |
 | :-:                                   | :-       | :-:    |
-| [2024](https://adventofcode.com/2025) | Fortran  |        |
+| [2026](https://adventofcode.com/2026) | Go       |        |
+| [2025](https://adventofcode.com/2025) | Fortran  |        |
 | [2024](https://adventofcode.com/2024) | Python   | **50** |
 | [2023](https://adventofcode.com/2023) | Swift    | 42     |
 | [2022](https://adventofcode.com/2022) | C        | **50** |
