@@ -3,7 +3,7 @@
 
 | Year                                  | Language | Stars  |
 | :-:                                   | :-       | :-:    |
-| [2026](https://adventofcode.com/2026) | Go       |        |
+| [2026](https://adventofcode.com/2026) | Elixir   | 2      |
 | [2025](https://adventofcode.com/2025) | Fortran  |        |
 | [2024](https://adventofcode.com/2024) | Python   | **50** |
 | [2023](https://adventofcode.com/2023) | Swift    | 42     |
